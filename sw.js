@@ -1,5 +1,5 @@
 /* The Numbers Realm Calculators - offline service worker (cache-first) */
-var CACHE = 'tnr-calc-v2';
+var CACHE = 'tnr-calc-v3';
 var ASSETS = [
   './',
   './index.html',
